@@ -1,0 +1,16 @@
+{
+  "name": "intelligent-cloud-application-catalog",
+  "version": "1.0.0",
+  "description": "Intelligent Cloud Application Catalog System — Hackathon Project",
+  "private": true,
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "start:backend": "cd backend && npm start",
+    "dev:backend": "cd backend && npm run dev",
+    "test:backend": "cd backend && npm test",
+    "start": "npm run start:backend"
+  },
+  "keywords": ["cloud", "catalog", "hackathon", "express", "nodejs"],
+  "author": "CloudCatalog Team",
+  "license": "MIT"
+}
